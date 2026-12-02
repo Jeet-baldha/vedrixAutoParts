@@ -222,7 +222,7 @@ export default function Home() {
           <p>Powering the Future of Mobility</p>
           <div><a href="#product-desk">Products</a><a href="#company">Company</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
         </div>
-        <div className="container footer-bottom"><span>© 2026 VEDRIX AUTO PARTS PVT. LTD.</span><span>Rajkot, Gujarat, India</span></div>
+        <div className="container footer-bottom"><span>© 2026 VEDRIX AUTO PARTS PVT. LTD.</span><span>Rajkot, Gujarat, India</span><a className="footer-credit" href="https://digirajkot.com" target="_blank" rel="noopener noreferrer">Made with <span aria-hidden="true">♥</span> by DigiRajkot.com</a></div>
       </footer>
 
       <a className="floating-wa" href={whatsapp("Hello VEDRIX AUTO, I have a product enquiry.")} target="_blank" rel="noopener noreferrer" aria-label="Chat with VEDRIX AUTO on WhatsApp"><WhatsAppIcon /></a>
